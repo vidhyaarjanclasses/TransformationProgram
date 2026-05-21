@@ -1,0 +1,516 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<!-- WhatsApp & Social Media Preview Meta Tags -->
+<meta property="og:title" content="Vidhyaarjan Classes | Discover Your Child's Hidden Einstein"/>
+<meta property="og:description" content="Attend our complimentary Cognitive Diagnostic Assessment for Class 9 & 10. Uncover your child's core learning style and help them confidently excel in Math & Science."/>
+<meta property="og:image" content="https://i.ibb.co/mFbDXc6K/1.png"/>
+<meta property="og:type" content="website" />
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;0,700;1,600&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet"/>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@tabler/icons-webfont@latest/tabler-icons.min.css"/>
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+:root{
+  --ivory:#faf7f2;
+  --ivory-dark:#f0ebe0;
+  --teal:#0f6e56;
+  --teal-light:#1d9e75;
+  --teal-faint:#e1f5ee;
+  --teal-mid:#b2e0d4;
+  --amber:#ba7517;
+  --amber-faint:#faeeda;
+  --text-primary:#1c1c1e;
+  --text-secondary:#4a5568;
+  --text-muted:#7a8699;
+  --white:#ffffff;
+  --border:#e2ddd4;
+  --navy:#1a2340;
+  --navy-dark:#0f1526;
+  --red-soft:#fff0f0;
+  --red-text:#9b2c2c;
+  --gold:#ba7517;
+}
+body{font-family:'Inter',sans-serif;background:var(--ivory);color:var(--text-primary);line-height:1.6;font-size:16px}
+h1,h2,h3{font-family:'Playfair Display',serif;line-height:1.25}
+
+/* ── TRUST BAR ── */
+.trust-bar{background:var(--navy-dark);padding:13px 0;border-bottom:3px solid var(--teal)}
+.trust-inner{width:100%;max-width:1600px;margin:0 auto;padding:0 clamp(1.5rem,5vw,5rem);display:grid;grid-template-columns:repeat(4,1fr);text-align:center}
+.trust-item{padding:0 1rem;border-right:1px solid rgba(255,255,255,0.1)}
+.trust-item:last-child{border-right:none}
+.trust-num{font-family:'Playfair Display',serif;font-size:clamp(1.3rem,2vw,1.8rem);font-weight:700;color:var(--white);line-height:1}
+.trust-num span{font-size:0.9rem;color:#9fe1cb}
+.trust-label{font-size:clamp(10px,1vw,12px);color:#94a3b8;margin-top:3px}
+
+/* ── HEADER (FIXED FOR MOBILE) ── */
+header{background:var(--white);border-bottom:1px solid var(--border);padding:1rem 0;position:sticky;top:0;z-index:100;box-shadow:0 1px 8px rgba(0,0,0,0.07)}
+.header-inner{width:100%;max-width:1600px;margin:0 auto;padding:0 clamp(1.5rem,5vw,5rem);display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:1rem}
+.logo-wrap{display:flex;flex-direction:column;line-height:1;flex:1}
+.logo-main{font-family:'Inter',sans-serif;font-weight:900;font-size:clamp(1.1rem,2vw,1.5rem);color:var(--teal);letter-spacing:2px;text-transform:uppercase}
+.logo-sub{font-size:0.85rem;font-weight:600;color:var(--amber);letter-spacing:4px;text-transform:uppercase;margin-top:2px}
+.logo-tagline{font-size:0.5rem;color:var(--text-muted);font-style:italic;margin-top:1px}
+.header-right{display:flex;align-items:center;gap:clamp(0.75rem,2vw,1.5rem);flex-wrap:wrap;justify-content:flex-end}
+.since-badge{font-size:clamp(10px,1vw,12px);color:var(--text-muted);white-space:nowrap}
+.since-badge strong{color:var(--teal)}
+.header-cta{background:var(--teal);color:var(--white);border:none;padding:clamp(8px,1vw,11px) clamp(12px,2vw,26px);border-radius:50px;font-size:clamp(11px,1.1vw,14px);font-weight:700;cursor:pointer;transition:background 0.2s;font-family:'Inter',sans-serif;box-shadow:0 4px 12px rgba(15,110,86,0.25);white-space:nowrap}
+.header-cta:hover{background:var(--teal-light)}
+
+/* ── HERO SECTION ── */
+.hero-section{background:var(--ivory)}
+.hero-grid{width:100%;max-width:1600px;margin:0 auto;padding:clamp(3rem,5vw,5.5rem) clamp(1.5rem,5vw,5rem);display:grid;grid-template-columns:1fr 1fr;gap:clamp(2rem,4vw,5rem);align-items:start}
+
+/* LEFT COPY */
+.hook-chip{display:inline-block;background:var(--amber-faint);color:var(--amber);font-size:11px;font-weight:700;letter-spacing:1.5px;text-transform:uppercase;padding:5px 14px;border-radius:50px;margin-bottom:1rem;border:1px solid #e8c98a}
+.pre-card{background:#c8ede3;border:1.5px solid var(--teal-mid);border-radius:10px;padding:1rem 1.25rem;margin-bottom:1.5rem}
+.pre-card p{font-size:clamp(0.95rem,1.4vw,1.08rem);font-weight:700;color:#0a4f3c;margin:0;line-height:1.5}
+.pre-card .sub{font-size:0.88rem;color:var(--teal);margin-top:4px;font-weight:500}
+.hero-copy h2{font-size:clamp(2rem,3.5vw,2.8rem);margin-bottom:1.4rem;color:var(--text-primary)}
+.hero-copy h2 em{color:var(--teal);font-style:italic}
+.hero-body{display:flex;flex-direction:column;gap:1rem}
+.hero-body p{color:var(--text-secondary);font-size:clamp(0.95rem,1.3vw,1.05rem);line-height:1.85}
+.pull-quote{border-left:3px solid #f87171;background:var(--red-soft);padding:1rem 1.25rem;border-radius:0 8px 8px 0}
+.pull-quote p{font-size:clamp(0.95rem,1.3vw,1.05rem);font-weight:600;color:var(--red-text);font-style:italic;margin:0}
+.resolution{background:var(--teal);border-left:none;padding:1.1rem 1.4rem;border-radius:8px;font-size:clamp(0.9rem,1.2vw,1rem);color:var(--white);font-weight:600;line-height:1.7}
+.resolution strong{color:var(--white);font-weight:800}
+.resolution em{color:rgba(255,255,255,0.88);font-style:italic;font-weight:400}
+
+/* ILLUSTRATION STRIP below copy */
+.illus-strip{margin-top:1.75rem;background:var(--white);border:1px solid var(--border);border-radius:12px;padding:1.25rem 1.5rem;display:flex;align-items:center;gap:1.25rem}
+.illus-icon{font-size:2rem;flex-shrink:0;line-height:1}
+.illus-connector{flex:1;height:2px;background:linear-gradient(to right,#e57373,#0f6e56);border-radius:2px;position:relative}
+.illus-connector::after{content:'';position:absolute;right:-6px;top:-4px;width:0;height:0;border-left:8px solid var(--teal);border-top:5px solid transparent;border-bottom:5px solid transparent}
+.illus-label{display:flex;flex-direction:column;align-items:center;gap:4px;flex-shrink:0}
+.illus-label span{font-size:9px;font-weight:700;text-transform:uppercase;letter-spacing:1px;color:var(--text-muted)}
+.mantra-chip{background:var(--navy-dark);color:#9fe1cb;font-size:10px;font-weight:600;padding:4px 12px;border-radius:50px;letter-spacing:0.5px;white-space:nowrap}
+
+/* RIGHT: FORM */
+.form-card{background:var(--white);border:1px solid var(--border);border-radius:16px;padding:clamp(1.5rem,2.5vw,2.5rem);box-shadow:0 4px 28px rgba(0,0,0,0.08);position:sticky;top:90px}
+.form-card h3{font-size:clamp(1.15rem,1.8vw,1.45rem);color:var(--text-primary);margin-bottom:0.3rem}
+.form-card>p{font-size:0.88rem;color:var(--text-muted);margin-bottom:1.4rem}
+.form-group{margin-bottom:0.85rem}
+.form-group label{display:block;font-size:10.5px;font-weight:700;color:var(--text-secondary);margin-bottom:5px;text-transform:uppercase;letter-spacing:0.5px}
+.form-group input,.form-group select,.form-group textarea{width:100%;padding:11px 13px;border:1.5px solid var(--border);border-radius:8px;font-size:14px;font-family:'Inter',sans-serif;background:var(--ivory);color:var(--text-primary);outline:none;transition:border 0.2s}
+.form-group input:focus,.form-group select:focus,.form-group textarea:focus{border-color:var(--teal);background:var(--white)}
+.form-group textarea{resize:vertical;min-height:72px}
+.form-row{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.btn-submit{width:100%;background:var(--teal);color:var(--white);border:none;padding:14px;border-radius:50px;font-size:15px;font-weight:700;cursor:pointer;margin-top:0.4rem;transition:background 0.2s;font-family:'Inter',sans-serif;box-shadow:0 4px 15px rgba(15,110,86,0.3);letter-spacing:0.2px}
+.btn-submit:disabled{background:#a0c4b9;cursor:not-allowed;box-shadow:none;transform:none}
+.form-note{text-align:center;font-size:11px;color:var(--text-muted);margin-top:8px}
+#form-success{display:none;background:var(--teal-faint);color:var(--teal);border-radius:8px;padding:1rem;text-align:center;font-weight:500;margin-top:1rem;font-size:14px;border:1px solid var(--teal-mid)}
+
+/* ── SUBJECTS STRIP ── */
+.subjects-strip{background:var(--teal);padding:1.4rem 0}
+.subjects-inner{width:100%;max-width:1600px;margin:0 auto;padding:0 clamp(1.5rem,5vw,5rem);display:flex;align-items:center;justify-content:center;flex-wrap:wrap}
+.subj-item{display:flex;align-items:center;gap:8px;padding:0 clamp(1rem,2.5vw,2.5rem);border-right:1px solid rgba(255,255,255,0.2);font-size:clamp(10px,1.1vw,13px);font-weight:700;color:var(--white);letter-spacing:1.5px;text-transform:uppercase}
+.subj-item:last-child{border-right:none}
+.subj-dot{width:5px;height:5px;border-radius:50%;background:#9fe1cb;flex-shrink:0}
+
+/* ── WHY ── */
+.why{padding:clamp(3rem,5vw,5rem) 0;background:var(--ivory-dark)}
+.why-inner{max-width:860px;margin:0 auto;padding:0 clamp(1.5rem,5vw,5rem);text-align:center}
+.section-eyebrow{font-size:11px;font-weight:700;letter-spacing:2px;text-transform:uppercase;color:var(--amber);margin-bottom:0.75rem}
+.why h2{font-size:clamp(1.6rem,2.5vw,2rem);margin-bottom:1.25rem;color:var(--text-primary)}
+.why-ram{background:var(--white);border-radius:12px;border:1px solid var(--border);border-left:4px solid var(--amber);padding:1.25rem 1.75rem;text-align:left;font-size:clamp(0.93rem,1.2vw,1.02rem);color:var(--text-secondary);line-height:1.85}
+.why-ram strong{color:var(--text-primary)}
+.why-fact{margin-top:1rem;background:var(--teal);border-radius:10px;padding:1.1rem 1.5rem;text-align:left;font-size:clamp(0.88rem,1.1vw,0.95rem);color:#e1f5ee;line-height:1.75}
+.why-fact strong{color:#9fe1cb}
+
+/* ── PHILOSOPHY (RESTORED) ── */
+.philosophy{padding:clamp(3rem,5vw,5rem) 0;text-align:center;background:var(--navy-dark)}
+.philosophy-inner{max-width:820px;margin:0 auto;padding:0 clamp(1.5rem,5vw,5rem)}
+.diya{font-size:2rem;display:block;margin-bottom:0.75rem}
+.sci-tag{display:inline-block;background:rgba(15,110,86,0.3);border:1px solid rgba(159,225,203,0.35);color:#9fe1cb;font-size:11px;font-weight:600;padding:4px 14px;border-radius:50px;margin-bottom:1.25rem;letter-spacing:1px}
+.philosophy h2{font-size:clamp(1.8rem,3vw,2.2rem);color:var(--white);margin-bottom:1rem}
+.philosophy p{color:#94a3b8;font-size:clamp(0.95rem,1.3vw,1.05rem);line-height:1.9}
+.philosophy p strong{color:#e2e8f0}
+
+/* ── REVIEWS ── */
+.reviews{padding:clamp(3rem,5vw,5rem) 0;background:var(--ivory)}
+.reviews-inner{width:100%;max-width:1600px;margin:0 auto;padding:0 clamp(1.5rem,5vw,5rem)}
+.reviews h2{font-size:clamp(1.7rem,2.8vw,2.2rem);text-align:center;margin-bottom:0.4rem;color:var(--text-primary)}
+.reviews-meta{text-align:center;margin-bottom:2.5rem}
+.stars-row{color:var(--gold);font-size:1.3rem;letter-spacing:4px;margin-bottom:3px}
+.rating-num{font-weight:700;font-size:0.95rem;color:var(--text-primary)}
+.rating-count{font-size:12px;color:var(--text-muted)}
+.review-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:clamp(1rem,2vw,1.5rem)}
+.review-card{background:var(--white);border:1px solid var(--border);border-radius:14px;padding:clamp(1rem,1.8vw,1.5rem);display:flex;flex-direction:column;justify-content:space-between;border-top:3px solid var(--teal-mid)}
+.review-stars{color:var(--gold);font-size:0.9rem;margin-bottom:0.7rem;letter-spacing:2px}
+.review-text{font-size:clamp(0.85rem,1.1vw,0.95rem);color:var(--text-secondary);line-height:1.75;margin-bottom:0.9rem;font-style:italic;flex:1}
+.reviewer-name{font-size:clamp(11px,1vw,13px);font-weight:700;color:var(--teal)}
+.google-badge{display:flex;align-items:center;justify-content:center;gap:7px;margin-top:1.75rem;color:var(--text-muted);font-size:12.5px}
+.g-dot{width:8px;height:8px;border-radius:50%;display:inline-block}
+
+/* ── FINAL CTA ── */
+.final-cta{padding:clamp(3.5rem,6vw,6rem) 0;text-align:center;background:var(--teal)}
+.final-cta h2{font-size:clamp(2rem,4vw,3rem);color:var(--white);margin-bottom:0.6rem}
+.final-cta p{color:#9fe1cb;font-size:clamp(0.95rem,1.3vw,1.05rem);margin-bottom:2rem;line-height:1.7;max-width:560px;margin-left:auto;margin-right:auto;padding:0 1.5rem}
+.btn-cta{background:var(--white);color:var(--teal);padding:14px 44px;border-radius:50px;font-size:clamp(0.95rem,1.3vw,1.05rem);font-weight:700;border:none;cursor:pointer;font-family:'Inter',sans-serif;transition:all 0.2s;box-shadow:0 4px 16px rgba(0,0,0,0.12)}
+.btn-cta:hover{background:var(--amber-faint);color:var(--amber);transform:translateY(-2px)}
+
+/* ── FOOTER ── */
+footer{background:var(--navy-dark);color:#475569;text-align:center;padding:1.75rem clamp(1.5rem,5vw,5rem);font-size:12.5px;border-top:3px solid var(--teal)}
+footer strong{color:#94a3b8}
+footer a{color:var(--teal);text-decoration:none}
+footer a:hover{text-decoration:underline}
+
+/* ── RESPONSIVE ── */
+@media(max-width:1024px){
+  .hero-grid{grid-template-columns:55fr 45fr}
+}
+@media(max-width:860px){
+  .trust-inner{grid-template-columns:repeat(2,1fr)}
+  .trust-item:nth-child(2){border-right:none}
+  .hero-grid{grid-template-columns:1fr;gap:2rem}
+  .form-card{position:static}
+  .review-grid{grid-template-columns:1fr 1fr}
+  .final-cta h2{font-size:2rem}
+  .illus-strip{display:none}
+}
+@media(max-width:540px){
+  .review-grid{grid-template-columns:1fr}
+  .form-row{grid-template-columns:1fr}
+  .subj-item{padding:0 0.6rem;font-size:9.5px}
+}
+</style>
+</head>
+<body>
+
+<!-- ① TRUST BAR -->
+<div class="trust-bar">
+  <div class="trust-inner">
+    <div class="trust-item">
+      <div class="trust-num">500<span>+</span></div>
+      <div class="trust-label">Students taught</div>
+    </div>
+    <div class="trust-item">
+      <div class="trust-num">4.8<span>★</span></div>
+      <div class="trust-label">Google rating</div>
+    </div>
+    <div class="trust-item">
+      <div class="trust-num">389</div>
+      <div class="trust-label">Scored 92–97% in CBSE</div>
+    </div>
+    <div class="trust-item">
+      <div class="trust-num">20<span>+</span></div>
+      <div class="trust-label">Top university selections</div>
+    </div>
+  </div>
+</div>
+
+<!-- ② HEADER (FIXED) -->
+<header>
+  <div class="header-inner">
+    <div class="logo-wrap">
+      <span class="logo-main">Vidhyaarjan</span>
+      <span class="logo-sub">Classes</span>
+      <span class="logo-tagline">Demystifying Science, Math &amp; Physics</span>
+      <span class="logo-tagline">Making them breezy, light, and easy.</span>
+    </div>
+    <div class="header-right">
+      <span class="since-badge">In service since <strong>2015</strong></span>
+      <button class="header-cta" onclick="document.getElementById('contact-form').scrollIntoView({behavior:'smooth'})">Take a Complimentary Assessment</button>
+    </div>
+  </div>
+</header>
+
+<!-- ③ HERO — copy LEFT, form RIGHT, no banner -->
+<section class="hero-section">
+  <div class="hero-grid">
+
+    <!-- LEFT: EMOTIONAL COPY + ILLUSTRATION -->
+    <div class="hero-copy">
+      <div class="hook-chip">For parents of Class 9 & 10 students</div>
+      <div class="pre-card">
+        <p>Is your child transitioning from Middle School (Classes 6–8) to High School (Classes 9–10)?</p>
+        <p class="sub">It is the most critical academic shift they will make.</p>
+      </div>
+      <h2>From <em>'Oh No'</em><br>to <em>'Aha!!'</em></h2>
+      <div class="hero-body">
+        <p>Your child just stepped into Class 9 — and suddenly, topics that felt easy in Classes 6–8, questions that were minutes away with zero brain-load, now feel completely out of reach. Time races by, topics blur, answers don't come.</p>
+        <div class="pull-quote">
+          <p>It's heart-breaking to watch your bright star get stuck.</p>
+        </div>
+        <p>If your child feels stuck after entering Class 9, believe us — <strong>they are not alone.</strong> Why do brilliant middle school students suddenly hit a wall? What changed?</p>
+        <p><strong>Well nothing, actually!!!</strong> Their subjects got deeper, but their learning methods didn't keep pace. Nothing is wrong with them. They just need a bridge to cross this new academic gap.</p>
+        <div class="resolution">
+          <strong>That bridge is what we build.</strong><br>
+          <em>We turn every "Oh No" moment into an "Aha!!" — The Vidhyaarjan Way.</em>
+        </div>
+      </div>
+
+      <!-- INLINE ILLUSTRATION -->
+      <div class="illus-strip">
+        <div class="illus-label">
+          <span style="font-size:2rem;line-height:1">🌀</span>
+          <span>Tamaso</span>
+        </div>
+        <div class="illus-connector"></div>
+        <div class="illus-label">
+          <span style="font-size:2rem;line-height:1">📖</span>
+          <div class="mantra-chip">तमसो मा ज्योतिर्गमय</div>
+        </div>
+        <div class="illus-connector"></div>
+        <div class="illus-label">
+          <span style="font-size:2rem;line-height:1">💡</span>
+          <span>Jyotirgamaya</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- RIGHT: FORM (FIXED - removed extra closing tag) -->
+    <div class="form-card" id="contact-form">
+      <h3>Book Your Complimentary Assessment!</h3>
+      <p>⭐ No commitment. Just a 45-minute session to uncover your child's cognitive learning style</p>
+      
+      <form id="assessment-form" name="google-sheet">
+        <div class="form-group">
+          <label>Student's Name *</label>
+          <input type="text" id="studentName" name="StudentName" placeholder="e.g. Aryan Sharma" required/>
+        </div>
+        <div class="form-group">
+          <label>Parent's Name *</label>
+          <input type="text" id="parentName" name="ParentName" placeholder="e.g. Mr. Yogendra Gupta/ Mrs. Shalini Saxena" required/>
+        </div>
+
+        <div class="form-row">
+          <div class="form-group">
+            <label>Class</label>
+            <select name="Class">
+              <option value="">Select</option>
+              <option value="Class 9">Class 9</option>
+              <option value="Class 10">Class 10</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label>Subject</label>
+            <select name="Subject">
+              <option value="">Select</option>
+              <option value="Maths">Maths</option>
+              <option value="Science / Physics">Science / Physics</option>
+              <option value="Both">Both</option>
+            </select>
+          </div>
+        </div>
+        
+        <div class="form-group">
+          <label>Parent's WhatsApp Number *</label>
+          <input type="tel" id="whatsapp" name="WhatsApp" placeholder="+91 98765 43210" required/>
+        </div>
+
+        <div class="form-group">
+          <label>Email Address <span style="color:#e53e3e">*</span></label>
+          <input type="email" id="emailAddress" name="EmailAddress" placeholder="e.g. parent@gmail.com" required/>
+        </div>
+        
+        <div class="form-group">
+          <label>⭐ Tell us about your child's learning needs (optional)</label>
+          <textarea name="LearningNeeds" placeholder="e.g. Finds concepts difficult, needs help with numericals..."></textarea>
+        </div>
+        
+        <button type="submit" class="btn-submit" id="submitBtn" disabled>Book Assessment →</button>
+        <input type="hidden" id="leadSource" name="Source" value="Organic / Direct Website Visit">
+      </form>
+      
+      <p class="form-note"><i class="ti ti-lock" style="font-size:12px;vertical-align:-1px"></i> Your details are 100% private. We'll only contact you to schedule the assessment.<br>We never share them.</p>
+      <div id="form-success">✓ We've received your assessment booking! Expect a call within 24 hours.</div>
+    </div>
+
+  </div>
+</section>
+
+<!-- ④ SUBJECTS STRIP -->
+<div class="subjects-strip">
+  <div class="subjects-inner">
+    <div class="subj-item"><span class="subj-dot"></span>Physics</div>
+    <div class="subj-item"><span class="subj-dot"></span>Maths</div>
+    <div class="subj-item"><span class="subj-dot"></span>Science</div>
+    <div class="subj-item"><span class="subj-dot"></span>NEET</div>
+    <div class="subj-item"><span class="subj-dot"></span>JEE</div>
+    <div class="subj-item"><span class="subj-dot"></span>Competitive Exams</div>
+    <div class="subj-item"><span class="subj-dot"></span>Foundation Courses</div>
+  </div>
+</div>
+
+<!-- ⑤ WHY -->
+<section class="why">
+  <div class="why-inner">
+    <div class="section-eyebrow">Understanding the problem</div>
+    <h2>Why Smart Kids Suddenly Struggle</h2>
+    <div class="why-ram">
+      Up to Class 8, learning is about the <strong>"Hard Drive"</strong> — storing facts. Class 9 suddenly demands the <strong>"RAM"</strong> — real-time reasoning under pressure. Your child's RAM gets overloaded. This is not a lack of intelligence. It is a lack of the right cognitive toolkit. <strong>We supply that toolkit.</strong>
+    </div>
+    <div class="why-fact">
+      <div style="background-color: #1a7054; color: white; padding: 30px; border-radius: 8px; margin-top: 20px; text-align: left; box-shadow: 0 4px 6px rgba(0,0,0,0.1);">
+    
+    <h3 style="margin-top: 0; font-size: 22px; border-bottom: 1px solid rgba(255,255,255,0.2); padding-bottom: 10px; margin-bottom: 20px;">
+        📌 The Reality
+    </h3>
+    
+    <p style="font-size: 16px; line-height: 1.6; margin-bottom: 15px;">
+        Everything your child learns between Class 6 and 10 is more than just a syllabus; it is the intellectual foundation that doesn’t just prepare them for board exams, but pays dividends for the rest of their lives.
+    </p>
+    
+    <p style="font-size: 16px; line-height: 1.6; margin-bottom: 15px;">
+        Whether they eventually aim for an MBA, CA, NDA, or UPSC, every top-tier competitive exam is ultimately evaluating the logical aptitude built by Class 10. Even traditionally non-STEM fields, like Economics and Statistics, are heavily math-intensive.
+    </p>
+    
+    <p style="font-size: 16px; line-height: 1.6; font-weight: bold; margin-bottom: 0; color: #ffd54f;">
+        And for students aiming for elite milestones like JEE or NEET, developing true conceptual clarity starting in Class 9 is absolutely non-negotiable.
+    </p>
+
+</div>
+    </div>
+  </div>
+</section>
+
+<!-- ⑦ REVIEWS -->
+<section class="reviews">
+  <div class="reviews-inner">
+    <h2>What Parents &amp; Students Say</h2>
+    <div class="reviews-meta">
+      <div class="stars-row">★★★★★</div>
+      <div class="rating-num">4.8 / 5.0 Rating</div>
+      <div class="rating-count">Actual authentic Google Reviews</div>
+    </div>
+    <div class="review-grid">
+      <div class="review-card">
+        <div><div class="review-stars">★★★★★</div>
+        <p class="review-text">"Excellent teaching methodology. A lot of practice is done in classes and teachers clear doubts very nicely. Best institute so far. 👍👍"</p></div>
+        <div class="reviewer-name">— Rahul Singh Jadon</div>
+      </div>
+      <div class="review-card">
+        <div><div class="review-stars">★★★★★</div>
+        <p class="review-text">"I liked the way Dushyant Sir teaches Mathematics. I observed a great transformation in me — it was a great learning..."</p></div>
+        <div class="reviewer-name">— Meenu Parjapat</div>
+      </div>
+      <div class="review-card">
+        <div><div class="review-stars">★★★★★</div>
+        <p class="review-text">"You are the best teacher for Maths. A calm person. The best teacher."</p></div>
+        <div class="reviewer-name">— Neil Suneja</div>
+      </div>
+      <div class="review-card">
+        <div><div class="review-stars">★★★★★</div>
+        <p class="review-text">"The best tuition classes of the town. I joined in my Class 10 standard and was very well taught."</p></div>
+        <div class="reviewer-name">— Jayant Kumar Sharma</div>
+      </div>
+    </div>
+    <div class="google-badge">
+      <span style="background:#4285F4" class="g-dot"></span>
+      <span style="background:#EA4335" class="g-dot"></span>
+      <span style="background:#FBBC05" class="g-dot"></span>
+      <span style="background:#34A853" class="g-dot"></span>
+      Verified on Google Reviews
+    </div>
+  </div>
+</section>
+
+<!-- ⑧ FINAL CTA -->
+<section class="final-cta">
+  <h2>Let's find their hidden Einstein.</h2>
+  <p>Just One complimentary session. No pressure. Just a conversation — and maybe a spark.</p>
+  <button class="btn-cta" onclick="document.getElementById('contact-form').scrollIntoView({behavior:'smooth'})">Book Your Assessment</button>
+</section>
+
+<!-- FOOTER (FIXED - clickable phone number) -->
+<footer>
+  <strong>Vidhyaarjan Classes</strong> · Since 2015<br>
+  <span style="margin-top:5px;display:inline-block">© 2026 Vidhyaarjan Classes. All rights reserved.</span>
+  <span style="margin-top:5px;display:inline-block">Contact: <a href="tel:+919999780721">+91-9999780721</a></span>
+</footer>
+
+<script>
+  // 1. Define all elements
+  const form = document.getElementById('assessment-form'); 
+  const studentName = document.getElementById('studentName');
+  const parentName = document.getElementById('parentName');
+  const whatsapp = document.getElementById('whatsapp');
+  const emailAddress = document.getElementById('emailAddress');
+  const submitBtn = document.getElementById('submitBtn');
+
+  // --- Invisible Lead Tracking Logic ---
+  const urlParams = new URLSearchParams(window.location.search);
+  const sourceInput = document.getElementById('leadSource');
+
+  // Your tracking dictionary
+  const trackingDictionary = {
+      "1": "WhatsApp Grp Share",
+      "2": "Facebook Grp Share",
+      "3": "Instagram Bio Profile Link",
+      "4": "Printed Flyer - Sector 15 Faridabad",
+      "5": "Via Mahesh JJ on WhatsApp",
+      "6": "Via Amit Tundla on WhatsApp",
+      "7": "Via Whatsapp DM \Campaign Name = Class9-10_Complimentary Cognitive Diagnostic Assessment Offer_May26",
+      "8": "Via GMBP#9\Campaign Name = Class9-10_Complimentary Cognitive Diagnostic Assessment Offer_May26",
+      "fb": "Facebook Page Organic Post",
+      "wa": "Direct WhatsApp Message"
+  };
+
+  // Catch the pointer from the URL and update the hidden field
+  if (urlParams.has('ref')) {
+      const pointer = urlParams.get('ref');
+      if (trackingDictionary[pointer]) {
+          sourceInput.value = trackingDictionary[pointer];
+      } else {
+          sourceInput.value = "Unknown Code: " + pointer;
+      }
+      window.history.replaceState(null, '', window.location.pathname);
+  }
+
+  // 2. Button Activation Logic
+  function checkFormValidity() {
+    if (studentName.value.trim() !== '' && parentName.value.trim() !== '' && whatsapp.value.trim() !== '' && emailAddress.value.trim() !== '') {
+      submitBtn.disabled = false;
+    } else {
+      submitBtn.disabled = true;
+    }
+  }
+
+  // Listen for typing in the mandatory fields
+  studentName.addEventListener('input', checkFormValidity);
+  parentName.addEventListener('input', checkFormValidity);
+  whatsapp.addEventListener('input', checkFormValidity);
+  emailAddress.addEventListener('input', checkFormValidity);
+
+  // 3. Google Sheets Submission Logic
+  const scriptURL = 'https://script.google.com/macros/s/AKfycbyodSZ30RnGfjkpzPKcjfJjO6ZqU2nLi4LMPwrodoLTmTokZLxnc5lH24H5McaZ1hWdlw/exec'; 
+
+  form.addEventListener('submit', e => {
+    e.preventDefault(); 
+    
+    const originalBtnText = submitBtn.innerText;
+    submitBtn.innerText = "Sending...";
+    submitBtn.disabled = true;
+    submitBtn.style.opacity = '0.7';
+
+    let requestBody = new URLSearchParams(new FormData(form));
+    
+    fetch(scriptURL, { 
+      method: 'POST', 
+      body: requestBody,   
+      mode: 'no-cors' 
+    })
+    .then(response => {
+      const successMsg = document.getElementById('form-success');
+      successMsg.style.display = 'block';
+      successMsg.scrollIntoView({behavior:'smooth', block:'nearest'});
+      
+      form.reset();
+      submitBtn.innerText = originalBtnText;
+      submitBtn.style.opacity = '1';
+      checkFormValidity(); 
+      
+      setTimeout(() => { successMsg.style.display = 'none'; }, 5000);
+    })
+    .catch(error => {
+      console.error('Error!', error.message);
+      alert("There was an error submitting the form. Please check your connection and try again.");
+      submitBtn.innerText = originalBtnText;
+      submitBtn.style.opacity = '1';
+      checkFormValidity(); 
+    });
+  });
+</script>
+</body>
+</html>
